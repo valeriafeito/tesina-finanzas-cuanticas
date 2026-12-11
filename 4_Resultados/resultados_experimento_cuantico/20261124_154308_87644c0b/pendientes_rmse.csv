@@ -1,0 +1,10 @@
+escenario,umbral_T,pendiente_log_log_RMSE_muestreo
+Aer con ruido,0,-0.5072970063561303
+Aer con ruido,50,-0.4930426725740836
+Aer con ruido,100,-0.4950115366643319
+Aer ideal,0,-0.49602574611391026
+Aer ideal,50,-0.492307269207324
+Aer ideal,100,-0.4944134516551565
+Monte Carlo clásico,0,-0.49731175148491485
+Monte Carlo clásico,50,-0.49552947832623945
+Monte Carlo clásico,100,-0.5023256962544286

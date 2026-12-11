@@ -1,0 +1,60 @@
+{
+  "origen": "resultados_monte_carlo/20261124_151226_7521a75f",
+  "modelo": "M1",
+  "objetivo": "2025-12",
+  "sha256": {
+    "vectores_cinco_qubits.npz": "7db74d35b374fd14cf1f669da9e5e0ce30e3472999fb23006250a12cbab39062",
+    "base_cinco_qubits.csv": "cff7301649a992be05afd576ddf38209b3885639660bcf021bf0cdb92740f1c4",
+    "probabilidades_exactas.csv": "fe728c0f51cb27fda2e9cb48e22e7dd4789c21b50149c41b365453270cab26d1",
+    "resumen_monte_carlo.csv": "fa8f78cb6dd287501e4fc94984042d0b95d212c804865be9a96a23dedfb8452c",
+    "protocolo.json": "3c263856941a3309ca3c26d34a2db6694bc97c46395441de2dd06f29b7d3c8e0"
+  },
+  "N": [
+    100,
+    500,
+    1000,
+    2500,
+    5000,
+    10000
+  ],
+  "repeticiones": 1000,
+  "semilla": 20261125,
+  "semillas": "SeedSequence por escenario y tamaño, con un hijo por repetición",
+  "bits": "q4 q3 q2 q1 q0; q_j -> c_j; i = int(bits, 2)",
+  "metodos_Aer": [
+    "statevector",
+    "density_matrix"
+  ],
+  "max_parallel_threads": 1,
+  "dispositivo": "CPU",
+  "base_gates": [
+    "rz",
+    "sx",
+    "x",
+    "cx"
+  ],
+  "optimization_level": 1,
+  "profundidad": 99,
+  "puertas_dos_qubits": 26,
+  "operaciones": {
+    "rz": 49,
+    "sx": 32,
+    "cx": 26,
+    "measure": 5,
+    "x": 3
+  },
+  "parametro_despolarizante_cx": 0.01,
+  "probabilidad_error_lectura_bit": 0.02,
+  "tolerancia_vector": 1e-12,
+  "error_maximo_vector": 7.022160630754115e-15,
+  "versiones": {
+    "python": "3.14.4",
+    "qiskit": "2.6.2",
+    "qiskit_aer": "0.18.4",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "plataforma": "Windows-11-10.0.26300-SP0"
+}
