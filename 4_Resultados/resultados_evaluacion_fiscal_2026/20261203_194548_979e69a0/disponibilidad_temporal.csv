@@ -1,0 +1,11 @@
+﻿objetivo,corte,periodo_predictor,fecha_publicacion_predictor,estado,ultimo_mes_base,fecha_publicacion_diciembre_2025,diciembre_publicado_al_corte,estado_archivo_historico
+2026-01,2025-12-31,2025-10,2025-11-17,acreditada_al_corte,2025-12,2026-01-16,False,disponibilidad integral pendiente de verificación
+2026-02,2026-01-31,2025-11,2025-12-16,acreditada_al_corte,2025-12,2026-01-16,True,disponibilidad integral pendiente de verificación
+2026-03,2026-02-28,2025-12,2026-01-16,acreditada_al_corte,2025-12,2026-01-16,True,disponibilidad integral pendiente de verificación
+2026-04,2026-03-31,2026-01,2026-02-18,acreditada_al_corte,2025-12,2026-01-16,True,disponibilidad integral pendiente de verificación
+2026-05,2026-04-30,2026-02,2026-03-16,acreditada_al_corte,2025-12,2026-01-16,True,disponibilidad integral pendiente de verificación
+2026-06,2026-05-31,2026-03,desconocida,desconocida,2025-12,2026-01-16,True,disponibilidad integral pendiente de verificación
+2026-07,2026-06-30,2026-04,2026-05-18,acreditada_al_corte,2025-12,2026-01-16,True,disponibilidad integral pendiente de verificación
+2026-08,2026-07-31,2026-05,2026-06-17,acreditada_al_corte,2025-12,2026-01-16,True,disponibilidad integral pendiente de verificación
+2026-09,2026-08-31,2026-06,2026-07-16,acreditada_al_corte,2025-12,2026-01-16,True,disponibilidad integral pendiente de verificación
+2026-10,2026-09-30,2026-07,2026-08-18,acreditada_al_corte,2025-12,2026-01-16,True,disponibilidad integral pendiente de verificación
