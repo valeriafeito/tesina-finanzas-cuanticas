@@ -1,0 +1,58 @@
+{
+  "modelo": "M1",
+  "objetivo": "2025-12",
+  "verificacion_notebook_03": {
+    "corrida_visible": "resultados_modelo_bayesiano/20261124_144210_5fd16610",
+    "corrida_citada": "resultados_modelo_bayesiano/20261124_140809_d2b16c6e",
+    "archivos_identicos": 52,
+    "meses_serie": 84,
+    "octubre_2019_presente": true,
+    "cortes": 33,
+    "ajustes_principales": 99,
+    "r_hat_max": 1.0042061137966471,
+    "ess_bulk_min": 2587.0547613767108,
+    "ess_tail_min": 2236.3881438647168,
+    "divergencias": 0,
+    "alcance": "retrospectivo_consolidado",
+    "enero_2026_incluido": false,
+    "sha256_serie": "8e5afc5ed3e7e3173155bf08504f1a27c22880c414e3800c495ec8bf9e3d334f"
+  },
+  "fuente_malla": "resultados_modelo_bayesiano/20261124_144210_5fd16610/malla_predictiva_M1_32.csv",
+  "sha256_malla": "f9a5eeb112f3f0bcef5c3cecf9412c8c99aa9a6bd24e5994425f939f632ef5e3",
+  "sha256_mezcla": "dd014141ded24f0adab381ef00445d0b688626963271af5911da6bb6896740ad",
+  "N": [
+    100,
+    500,
+    1000,
+    2500,
+    5000,
+    10000
+  ],
+  "repeticiones": 1000,
+  "semilla": 20261124,
+  "flujos": "PCG64, SeedSequence.spawn por N y luego por repetición, índices desde cero",
+  "bits": "q4 q3 q2 q1 q0; q_j -> c_j; i = int(bits, 2)",
+  "intervalos": "Wilson 95 % por repetición",
+  "metricas": [
+    "N",
+    "umbral_T",
+    "repeticiones",
+    "p_exacta",
+    "media",
+    "error_absoluto_medio",
+    "sesgo",
+    "rmse",
+    "desvio",
+    "cobertura_wilson_95",
+    "mediana_segundos",
+    "rmse_teorico"
+  ],
+  "tiempo": "Sorteo y conteo de tres eventos, en segundos",
+  "versiones": {
+    "python": "3.14.4",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  }
+}
