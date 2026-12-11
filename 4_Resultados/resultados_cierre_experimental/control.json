@@ -1,0 +1,11 @@
+{
+  "job_id": "dc6emo6q4uuc73abg6i0",
+  "shots": 1000,
+  "estados_observados": 30,
+  "variacion_total_32": 0.09403433765654257,
+  "variacion_total_4": 0.057166554341181945,
+  "espera_segundos": 1.657535,
+  "qpu_segundos": 2,
+  "sha256_zip_resultados": "dfa5c817e16bad495198497a4d0235a7c9136516b363b408786f41a9705e01cf",
+  "sha256_zip_entrada": "ad1e267f16aea2c0c0a0f235e647b36bc13cd90b5b8b1eb55bbe51e2fea9329a"
+}
